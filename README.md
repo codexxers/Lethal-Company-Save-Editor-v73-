@@ -13,3 +13,7 @@
 ![SampleImage.png](SampleImage.png)
 
 GitHub: https://github.com/codexxers/Lethal-Company-Save-Editor-v73-
+
+## About
+
+Lethal-Company-Save-Editor-v73- is a Lethal Company save editor that is open source, built in C#/.NET 8.0 using WPF. This repository updates and continues work based on prior contributions (including Arshan's original work).
