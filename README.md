@@ -1,6 +1,6 @@
 # Lethal Company Save Editor
 
-## Features(Header)
+## Features
 
 - Automatic or Manual save folder finder. Automatic looks for the save files in their default directory while manual allows you to pick a folder to search
 - Adapative save file picker. If your folder has multiple or perhaps only a single save file, the program does not force you to have all 3 saves in the same folder allowing you to copy a specific save file to an isolated folder and tinker with it there safely.
